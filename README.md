@@ -38,16 +38,7 @@ The models were evaluated using:
 * NumPy
 * Scikit-learn
 * Matplotlib
-* Jupyter Notebook
 
-## 📂 Project Structure
-
-```
-├── Build_Classification_Model.ipynb
-├── Build_Classification_Model.py
-├── Dataset.csv
-├── README.md
-```
 
 ## 🎯 Learning Outcomes
 
@@ -60,13 +51,7 @@ Through this project, I gained hands-on experience in:
 * Comparing algorithm performance
 * Working with Scikit-learn for supervised learning
 
-## 📌 Future Improvements
 
-* Hyperparameter tuning
-* Cross-validation
-* Feature engineering
-* Model optimization
-* Additional classification algorithms
 
 ## 👩‍💻 Author
 
